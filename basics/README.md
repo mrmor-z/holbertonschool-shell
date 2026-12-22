@@ -9,3 +9,4 @@
 - `6-firstdirectory`: creates the directory my_first_directory in /tmp.
 - `7-move that file`: moves files.
 - `8-firstdelete`: deletes the file betty from /tmp/my_first_directory.
+- `9-firstdirdeletion`: deletes the folder  /tmp/my_first_directory.
