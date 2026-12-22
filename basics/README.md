@@ -11,3 +11,4 @@
 - `8-firstdelete`: deletes the file betty from /tmp/my_first_directory.
 - `9-firstdirdeletion`: deletes the folder  /tmp/my_first_directory.
 - `10-back`: takes you to the previous folder.
+- `11-lists`: lists all files in the current, parent and /boot directories in long format.
