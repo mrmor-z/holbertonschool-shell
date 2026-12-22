@@ -5,3 +5,4 @@
 - `2-bring_me_home`: changes the working directory to the home directory.
 - `3-listfiles`: lists the current directory in long format.
 - `4-listmorefiles`: lists the current directory in long format including hidden files
+- `5-listfilesdigitonly`: lists the current directory in long format and numbered 
