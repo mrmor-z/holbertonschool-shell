@@ -14,3 +14,4 @@
 - `11-lists`: lists all files in the current, parent and /boot directories in long format.
 - `12-file_type`: prints the type of the file /tmp/iamafile.
 - `13-symbolic_link`: creates a symbolic link to /bin/ls named __ls__.
+- `14-copy_html`: copies new or updated HTML files to the parent directory.
