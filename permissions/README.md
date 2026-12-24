@@ -15,3 +15,4 @@
 - `13-change_group`: changes the group owner of the file hello to school.
 - `14-change_owner_and_group`: changes the owner to vincent and the group to staff for everything in the working directory.
 - `15-symbolic_link_permissions`: changes the owner and group of the symbolic link _hello to vincent and staff.
+- `16-if_only`: changes the owner of the file hello to vincent only if it is owned by guillaume.
