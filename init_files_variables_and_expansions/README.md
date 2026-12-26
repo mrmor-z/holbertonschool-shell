@@ -10,3 +10,7 @@
 - `8-true_knowledge`: prints the sum of 128 and the variable TRUEKNOWLEDGE.
 - `9-divide_and_rule`: prints the result of POWER divided by DIVIDE.
 - `10-love_exponent_breath`: displays the result of BREATH to the power LOVE.
+- `11-binary_to_decimal`: converts the number in BINARY from base 2 to base 10.
+- `12-combinations`: prints all combinations of two lowercase letters, except oo.
+- `13-print_float`: prints the number in NUM with two decimal places.
+- `14-decimal_to_hexadecimal`: converts the number in DECIMAL from base 10 to base 16.
