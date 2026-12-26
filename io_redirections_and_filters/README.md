@@ -19,3 +19,6 @@
 - `17-hidethisword`: displays the lines that do not contain bin in /etc/passwd.
 - `18-letteronly`: displays the lines starting with a letter in /etc/ssh/sshd_config.
 - `19-AZ`: replaces the characters A and c with Z and e.
+- `20-hiago`: removes all letters c and C from the input.
+- `21-reverse`: reverses its input.
+- `22-users_and_homes`: displays all users and their home directories, sorted by users.
