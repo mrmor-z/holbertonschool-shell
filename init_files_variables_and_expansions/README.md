@@ -5,3 +5,8 @@
 - `3-paths`: counts the number of directories in the PATH.
 - `4-global_variables`: lists the environment variables.
 - `5-local_variables`: lists all local variables, environment variables and functions.
+- `6-create_local_variable`: creates a local variable BEST with the value School.
+- `7-create_global_variable`: creates a global variable BEST with the value School.
+- `8-true_knowledge`: prints the sum of 128 and the variable TRUEKNOWLEDGE.
+- `9-divide_and_rule`: prints the result of POWER divided by DIVIDE.
+- `10-love_exponent_breath`: displays the result of BREATH to the power LOVE.
