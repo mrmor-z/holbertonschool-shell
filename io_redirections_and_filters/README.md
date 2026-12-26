@@ -13,3 +13,9 @@
 - `11-directories`: counts the directories and subdirectories in the current directory.
 - `12-newest_files`: displays the 10 newest files in the current directory.
 - `13-unique`: prints only the words that appear exactly once, sorted.
+- `14-findthatword`: displays the lines containing root in /etc/passwd.
+- `15-countthatword`: displays the number of lines containing bin in /etc/passwd.
+- `16-whatsnext`: displays the lines containing root and the 3 lines after them in /etc/passwd.
+- `17-hidethisword`: displays the lines that do not contain bin in /etc/passwd.
+- `18-letteronly`: displays the lines starting with a letter in /etc/ssh/sshd_config.
+- `19-AZ`: replaces the characters A and c with Z and e.
